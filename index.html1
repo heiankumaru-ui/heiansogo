@@ -1,1 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>会社概要 | 有限会社平安総合コンサルタント</title>
+  <style>
+    body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    h1 { border-bottom: 2px solid #2c5e3b; padding-bottom: 10px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; }
+    th { background-color: #f4f7f5; width: 30%; }
+    .business-list { list-style: none; margin: 0; padding: 0; }
+    .business-list li { margin-bottom: 12px; }
+    .business-list li:last-child { margin-bottom: 0; }
+    .business-title { font-weight: bold; color: #2c5e3b; display: block; }
+  </style>
+</head>
+<body>
 
+  <h1>会社概要</h1>
+  <table>
+    <tr>
+      <th>商号</th>
+      <td>有限会社平安総合コンサルタント</td>
+    </tr>
+    <tr>
+      <th>所在地</th>
+      <td>〒232-0066 神奈川県横浜市南区六ツ川1-146 太陽ビル1F</td>
+    </tr>
+    <tr>
+      <th>電話番号</th>
+      <td>045-711-8832</td>
+    </tr>
+    <tr>
+      <th>営業時間</th>
+      <td>9:00〜18:00（定休日：日曜日）</td>
+    </tr>
+    <tr>
+      <th>事業内容</th>
+      <td>
+        <ul class="business-list">
+          <li>
+            <span class="business-title">1. 不動産事業</span>
+            不動産取引（売買・仲介）、不動産賃貸管理、資産運用コンサルティングなど
+          </li>
+          <li>
+            <span class="business-title">2. 建築事業</span>
+            木造注文住宅、リフォーム・リノベーション、介護保険住宅改修など
+          </li>
+          <li>
+            <span class="business-title">3. 民泊宿泊施設</span>
+            民泊施設の運営・管理、宿泊施設コンサルティングなど
+          </li>
+          <li>
+            <span class="business-title">4. 外国人事業</span>
+            外国人人材紹介、登録支援機関業務、留学生紹介・留学生代理募集など
+          </li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
